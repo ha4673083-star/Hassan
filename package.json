@@ -1,0 +1,19 @@
+{
+  "name": "arabic-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord Slash Commands Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "discordjs",
+    "bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  }
+}
